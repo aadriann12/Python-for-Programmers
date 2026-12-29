@@ -2,16 +2,15 @@ import unittest
 
 from tests import load
 
-project_name = load(23, "project_name")
+f = load(23, "in_venv")
 
 
-class Day23(unittest.TestCase):
-    def test_name(self):
-        self.assertEqual(project_name('[project]\nname="course"'), "course")
+class Test23(unittest.TestCase):
+    def test_1(self):
+        self.assertTrue(f("/env", "/usr") is True)
 
-    def test_missing_name(self):
-        with self.assertRaises(KeyError):
-            project_name("[project]")
+    def test_2(self):
+        self.assertTrue(f("/usr", "/usr") is False)
 
-    def test_duplicate_names(self):
-        self.assertEqual(project_name('name="root"\n[project]\nname="app"'), "app")
+    def test_3(self):
+        self.assertTrue(f("C:/v", "C:/Python") is True)

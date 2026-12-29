@@ -1,8 +1,5 @@
-"""Día 22 · Objetos y protocolos
-
-Construye Lote(datos) guardando una instantánea en una tupla. Permite dos recorridos aunque datos sea un iterador.
-"""
+"""Extrae los href no vacíos de enlaces a en orden, conservando duplicados."""
 
 
-class Lote:
-    pass
+def links(html):
+    raise NotImplementedError

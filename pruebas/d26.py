@@ -2,22 +2,15 @@ import unittest
 
 from pruebas import cargar
 
-evento = cargar(26, "evento")
+f = cargar(26, "page")
 
 
-class Dia26(unittest.TestCase):
-    def test_alta(self):
-        self.assertEqual(evento('{"tipo":"alta","nombre":"Ana","id":1}'), "Ana")
+class Test26(unittest.TestCase):
+    def test_1(self):
+        self.assertTrue(f("Ada") == "<h1>Ada</h1>")
 
-    def test_tipo_incorrecto(self):
-        self.assertIs(evento('{"tipo":"alta","nombre":3}'), None)
+    def test_2(self):
+        self.assertTrue(f("<b>") == "<h1>&lt;b&gt;</h1>")
 
-    def test_lista(self):
-        self.assertIs(evento("[]"), None)
-
-    def test_sintaxis(self):
-        with self.assertRaises(ValueError):
-            evento("{")
-
-    def test_otro_evento(self):
-        self.assertIsNone(evento('{"tipo":"baja","nombre":"Eva"}'))
+    def test_3(self):
+        self.assertTrue(f("A & B") == "<h1>A &amp; B</h1>")

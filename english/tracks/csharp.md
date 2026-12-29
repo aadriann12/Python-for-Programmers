@@ -40,11 +40,11 @@ Here LINQ traverses the array twice and returns 12 twice. Python prints 12 and t
 
 ## Your first five lessons
 
-1. [14 · Stable sorting](../days/14.md)
-1. [19 · Files and resources](../days/19.md)
-1. [20 · Generators](../days/20.md)
-1. [21 · Data classes](../days/21.md)
-1. [29 · Asynchronous concurrency](../days/29.md)
+1. [14 · Stable sorting](../days/14_higher_order_functions/README.md)
+1. [19 · Files and resources](../days/19_file_handling/README.md)
+1. [31 · Generators](../days/31_generators/README.md)
+1. [21 · Data classes](../days/21_classes_and_objects/README.md)
+1. [38 · Asynchronous concurrency](../days/38_asynchronous_concurrency/README.md)
 
 **Transfer exercise.** Repeat the sum without caching doubled values by defining a function that creates a fresh generator.
 

@@ -34,11 +34,11 @@ Both show false followed by true. A key may exist with a null value. To mimic PH
 
 ## Your first five lessons
 
-1. [02 · The disappearing zero](../days/02.md)
-1. [05 · Shared lists](../days/05.md)
-1. [08 · Dictionaries and absence](../days/08.md)
-1. [20 · Generators](../days/20.md)
-1. [27 · SQLite parameters](../days/27.md)
+1. [02 · The disappearing zero](../days/02_variables_and_built_in_functions/README.md)
+1. [05 · Shared lists](../days/05_lists/README.md)
+1. [08 · Dictionaries and absence](../days/08_dictionaries/README.md)
+1. [31 · Generators](../days/31_generators/README.md)
+1. [36 · SQLite parameters](../days/36_sqlite_parameters/README.md)
 
 **Transfer exercise.** Port a parameterized PDO query to SQLite. Try a surname containing a quote.
 

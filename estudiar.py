@@ -12,18 +12,20 @@ from pathlib import Path
 import pruebas
 
 RAIZ = Path(__file__).resolve().parent
-DIAS = range(1, 31)
+DIAS = range(1, 39)
 
 
 def leccion(dia):
-    return (RAIZ / f"dias/{dia:02}.md").read_text(encoding="utf-8")
+    return next((RAIZ / "dias").glob(f"{dia:02}_*/README.md")).read_text(
+        encoding="utf-8"
+    )
 
 
 def pendiente(dia):
     plantilla = RAIZ / f"retos/d{dia:02}.py"
     return any(
         linea.strip() == "raise NotImplementedError"
-        or (dia in (21, 22) and linea.strip() == "pass")
+        or (dia in (21, 32) and linea.strip() == "pass")
         for linea in plantilla.read_text(encoding="utf-8").splitlines()
     )
 
@@ -44,16 +46,21 @@ def evaluar(dia, detallado):
     return "Superado" if correcto else "Revisar", resultado.testsRun, salida.getvalue()
 
 
+def lesson_path(dia):
+    root = RAIZ
+    return next((root / "dias").glob(f"{dia:02}_*/README.md")).relative_to(root)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("dia", type=int, nargs="?", help="Día del 1 al 30")
+    parser.add_argument("dia", type=int, nargs="?", help="Día del 1 al 38")
     modos = parser.add_mutually_exclusive_group()
     modos.add_argument("--soluciones", action="store_true", help="Probar la referencia")
     modos.add_argument("--progreso", action="store_true", help="Resumen sin trazas")
     modos.add_argument("--pista", action="store_true", help="Pista del día elegido")
     args = parser.parse_args()
     if args.dia is not None and args.dia not in DIAS:
-        parser.error("Elige un día entre 1 y 30")
+        parser.error("Elige un día entre 1 y 38")
     if args.pista:
         if args.dia is None:
             parser.error("Indica el día, por ejemplo, estudiar.py 5 --pista")
@@ -85,12 +92,12 @@ def main():
     print(f"\n{superados}/{len(dias)} retos superados · {total} pruebas ejecutadas")
     if revisar or pendientes:
         dia = (revisar or pendientes)[0]
-        print(f"Abre dias/{dia:02}.md y completa retos/d{dia:02}.py")
+        print(f"Abre {lesson_path(dia)} y completa retos/d{dia:02}.py")
         print(
             f"Para ver una pista, ejecuta {Path(sys.executable).name} estudiar.py {dia} --pista"
         )
     elif args.dia and args.dia < 30:
-        print(f"Siguiente tema en dias/{args.dia + 1:02}.md")
+        print(f"Siguiente tema en {lesson_path(args.dia + 1)}")
     elif not args.soluciones:
         print("Pon a prueba lo aprendido en guias/repaso.md")
     return int(bool(revisar or (pendientes and not args.progreso)))

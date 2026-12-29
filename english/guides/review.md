@@ -42,7 +42,7 @@ Build requirements once, even if supplied as a generator. Subtract granted permi
 
 </details>
 
-Review [sets](../days/07.md), [dictionaries](../days/08.md) and [iteration](../days/10.md). Continue to [day 11](../days/11.md).
+Review [sets](../days/07_sets/README.md), [dictionaries](../days/08_dictionaries/README.md) and [iteration](../days/10_loops/README.md). Continue to [day 11](../days/11_functions/README.md).
 
 ## Workshop 2
 
@@ -86,11 +86,11 @@ Partition always returns three fields. Integer conversion accepts surrounding sp
 
 </details>
 
-Review [exceptions](../days/17.md) and [generators](../days/20.md). Continue to [day 21](../days/21.md).
+Review [exceptions](../days/17_exception_handling/README.md) and [generators](../days/31_generators/README.md). Continue to [day 21](../days/21_classes_and_objects/README.md).
 
 ## Final review
 
-Before completing the [order report](../days/30.md), check your understanding.
+Before completing the [order report](../days/30_conclusions_and_final_project/README.md), check your understanding.
 
 - [ ] Explain why zero-amount customers must appear.
 - [ ] Distinguish broken JSON from valid documents with the wrong shape.

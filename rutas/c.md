@@ -36,11 +36,11 @@ En C moderno obtienes `-2 -1`. En Python, `-3 2`. En ambos casos se cumple cocie
 
 ## Tus primeras cinco lecciones
 
-1. [03 · División y resto](../dias/03.md)
-1. [04 · Texto y cortes](../dias/04.md)
-1. [09 · Comparaciones encadenadas](../dias/09.md)
-1. [17 · Excepciones precisas](../dias/17.md)
-1. [19 · Archivos y recursos](../dias/19.md)
+1. [03 · División y resto](../dias/03_operadores/README.md)
+1. [04 · Texto y cortes](../dias/04_cadenas_de_texto/README.md)
+1. [09 · Comparaciones encadenadas](../dias/09_condicionales/README.md)
+1. [17 · Excepciones precisas](../dias/17_manejo_de_excepciones/README.md)
+1. [19 · Archivos y recursos](../dias/19_manejo_de_archivos/README.md)
 
 **Prueba de transferencia.** Calcula el número de bytes UTF-8 y la longitud en puntos de código de una palabra con tildes. Repite con un emoji.
 

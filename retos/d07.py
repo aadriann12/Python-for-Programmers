@@ -1,4 +1,4 @@
-"""Día 07 · Permisos con conjuntos
+"""Práctica 07 · Permisos con conjuntos
 
 Devuelve una lista ordenada de permisos requeridos ausentes, sin duplicados.
 """

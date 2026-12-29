@@ -1,3 +1,3 @@
-def balance(db, customer):
-    sql = "SELECT COALESCE(SUM(amount), 0) FROM transactions WHERE customer = ?"
-    return db.execute(sql, (customer,)).fetchone()[0]
+def active(collection):
+    rows = collection.find({"active": True}, {"name": 1, "_id": 0})
+    return [row["name"] for row in rows]

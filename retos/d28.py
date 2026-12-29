@@ -1,8 +1,5 @@
-"""Día 28 · Funciones y decoradores
-
-Crea un decorador que devuelva None ante ValueError y propague otros errores. Conserva metadatos y admite argumentos nombrados.
-"""
+"""Devuelve el JSON decodificado para 200, None para 204 y lanza ValueError para otros estados."""
 
 
-def seguro(fn):
+def decode(status, body):
     raise NotImplementedError

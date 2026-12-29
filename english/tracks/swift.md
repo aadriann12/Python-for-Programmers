@@ -38,11 +38,11 @@ Swift arrays have value semantics and print 2 3. Python shares one list and prin
 
 ## Your first five lessons
 
-1. [01 · Equality and identity](../days/01.md)
-1. [02 · The disappearing zero](../days/02.md)
-1. [05 · Shared lists](../days/05.md)
-1. [13 · Comprehensions](../days/13.md)
-1. [17 · Precise exception handling](../days/17.md)
+1. [01 · Equality and identity](../days/01_introduction_to_python/README.md)
+1. [02 · The disappearing zero](../days/02_variables_and_built_in_functions/README.md)
+1. [05 · Shared lists](../days/05_lists/README.md)
+1. [13 · Comprehensions](../days/13_list_comprehensions/README.md)
+1. [17 · Precise exception handling](../days/17_exception_handling/README.md)
 
 **Transfer exercise.** Convert strings to integers while dropping failed conversions. Include zero and an empty string.
 

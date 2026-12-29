@@ -38,11 +38,11 @@ El array de Swift tiene semántica de valor e imprime `2 3`. En Python ambos nom
 
 ## Tus primeras cinco lecciones
 
-1. [01 · Valores e identidad](../dias/01.md)
-1. [02 · El cero que desaparece](../dias/02.md)
-1. [05 · Listas compartidas](../dias/05.md)
-1. [13 · Comprensiones](../dias/13.md)
-1. [17 · Excepciones precisas](../dias/17.md)
+1. [01 · Valores e identidad](../dias/01_introduccion_a_python/README.md)
+1. [02 · El cero que desaparece](../dias/02_variables_y_funciones_integradas/README.md)
+1. [05 · Listas compartidas](../dias/05_listas/README.md)
+1. [13 · Comprensiones](../dias/13_comprension_de_listas/README.md)
+1. [17 · Excepciones precisas](../dias/17_manejo_de_excepciones/README.md)
 
 **Prueba de transferencia.** Convierte una secuencia de cadenas en enteros descartando solo las conversiones fallidas. Incluye la cadena cero y una cadena vacía.
 

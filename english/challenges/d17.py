@@ -1,4 +1,4 @@
-"""Day 17 · Precise exception handling
+"""Practice 17 · Precise exception handling
 
 Return int(text) or None for malformed text. Let TypeError propagate for None.
 """

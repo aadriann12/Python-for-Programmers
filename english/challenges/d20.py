@@ -1,8 +1,8 @@
-"""Day 20 · Generators
+"""Practice 20 · Environments and packages
 
-Yield only values greater than zero on demand. The input may be infinite.
+Use tomllib to read project.name from TOML text. Propagate KeyError if missing.
 """
 
 
-def positives(numbers):
+def project_name(text):
     raise NotImplementedError

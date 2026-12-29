@@ -1,8 +1,5 @@
-"""Día 24 · Agrupar datos
-
-Devuelve el evento más frecuente o None para entrada vacía. En empate gana el primero que apareció.
-"""
+"""Devuelve la pareja media y mediana de una secuencia numérica. Para la secuencia vacía devuelve None."""
 
 
-def frecuente(eventos):
+def summary(values):
     raise NotImplementedError

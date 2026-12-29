@@ -1,8 +1,8 @@
-[Inicio](../README.md) · [Diagnóstico](diagnostico.md) · [Primer tema](../dias/01.md)
+[Inicio](../README.md) · [Diagnóstico](diagnostico.md) · [Primer tema](../dias/01_introduccion_a_python/README.md)
 
 # Tu primera sesión
 
-Necesitas Python 3.11 o posterior, una terminal y un editor de texto. El curso usa la biblioteca estándar. Si solo quieres leer, puedes recorrer las lecciones y desplegar las respuestas en GitHub.
+Necesitas Python 3.11 o posterior, una terminal y un editor de texto. Las pruebas usan la biblioteca estándar. El ejemplo opcional del día 25 requiere pandas. Si solo quieres leer, puedes recorrer las lecciones y desplegar las respuestas en GitHub.
 
 ## 1. Comprueba el intérprete
 
@@ -25,7 +25,7 @@ Si aparece `1/1 retos superados`, la solución de referencia funciona en tu equi
 
 ## 3. Completa un ejercicio
 
-1. Abre [el día 1](../dias/01.md). Tapa mentalmente la salida y anota tu predicción.
+1. Abre [el día 1](../dias/01_introduccion_a_python/README.md). Tapa mentalmente la salida y anota tu predicción.
 2. En [retos/d01.py](../retos/d01.py), conserva la firma y reemplaza la línea `raise NotImplementedError` por tu implementación. En las plantillas de clase sustituye `pass` y añade los decoradores que correspondan.
 3. Guarda los cambios y ejecuta `python3 estudiar.py 1`.
 4. Si falla, busca el nombre del caso y la última línea de la traza. En `assertEqual(obtenido, esperado)` el resultado de tu código va a la izquierda. Ejecuta `python3 estudiar.py 1 --pista` si te bloqueas.
@@ -92,7 +92,7 @@ py -3 -m venv .venv
 | `IndentationError` | Comprueba los bloques y evita mezclar tabuladores con espacios. |
 | `ModuleNotFoundError: tomllib` | Comprueba la versión del intérprete que ejecuta la terminal. |
 | La marca sigue en Pendiente | Guarda el archivo de `retos` y retira la instrucción provisional. |
-| El día 29 devuelve `TimeoutError` | Comprueba si estás esperando cada consulta antes de iniciar la siguiente. |
+| El ejercicio 38 devuelve `TimeoutError` | Comprueba si estás esperando cada consulta antes de iniciar la siguiente. |
 | Todo pasa sin haber hecho el reto | Comprueba si has usado `--soluciones` por accidente. |
 
-[Elegir mi ruta](../README.md#elige-tu-lenguaje) · [Empezar el día 1](../dias/01.md)
+[Elegir mi ruta](../README.md#elige-tu-lenguaje) · [Empezar el día 1](../dias/01_introduccion_a_python/README.md)

@@ -42,11 +42,11 @@ El vector original de C++ mantiene tamaño 1. La lista de Python pasa a tamaño 
 
 ## Tus primeras cinco lecciones
 
-1. [01 · Valores e identidad](../dias/01.md)
-1. [05 · Listas compartidas](../dias/05.md)
-1. [19 · Archivos y recursos](../dias/19.md)
-1. [20 · Generadores](../dias/20.md)
-1. [22 · Objetos y protocolos](../dias/22.md)
+1. [01 · Valores e identidad](../dias/01_introduccion_a_python/README.md)
+1. [05 · Listas compartidas](../dias/05_listas/README.md)
+1. [19 · Archivos y recursos](../dias/19_manejo_de_archivos/README.md)
+1. [31 · Generadores](../dias/31_generadores/README.md)
+1. [32 · Objetos y protocolos](../dias/32_objetos_y_protocolos/README.md)
 
 **Prueba de transferencia.** Compara `copy.copy` y `copy.deepcopy` sobre una lista de listas. Modifica un elemento interior y explica qué se comparte.
 

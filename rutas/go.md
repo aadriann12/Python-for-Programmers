@@ -39,11 +39,11 @@ En ambos casos verás cero y falso. El acceso directo `m["y"]` en Python lanzar�
 
 ## Tus primeras cinco lecciones
 
-1. [06 · Desempaquetado](../dias/06.md)
-1. [08 · Diccionarios y ausencia](../dias/08.md)
-1. [17 · Excepciones precisas](../dias/17.md)
-1. [22 · Objetos y protocolos](../dias/22.md)
-1. [29 · Concurrencia asíncrona](../dias/29.md)
+1. [06 · Desempaquetado](../dias/06_tuplas/README.md)
+1. [08 · Diccionarios y ausencia](../dias/08_diccionarios/README.md)
+1. [17 · Excepciones precisas](../dias/17_manejo_de_excepciones/README.md)
+1. [32 · Objetos y protocolos](../dias/32_objetos_y_protocolos/README.md)
+1. [38 · Concurrencia asíncrona](../dias/38_concurrencia_asincrona/README.md)
 
 **Prueba de transferencia.** Escribe una función que lea una clave y devuelva una pareja valor y presencia. Prueba con cero, ausencia y None.
 

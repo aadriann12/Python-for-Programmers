@@ -1,4 +1,4 @@
-"""Día 08 · Diccionarios y ausencia
+"""Práctica 08 · Diccionarios y ausencia
 
 Lee la clave lang con alternativa "es" solo cuando falta.
 """

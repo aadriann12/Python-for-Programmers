@@ -36,11 +36,11 @@ El fragmento para JShell de Java 17 y el código Python producen `[6, 10]`. La c
 
 ## Tus primeras cinco lecciones
 
-1. [01 · Valores e identidad](../dias/01.md)
-1. [12 · Módulos y rutas](../dias/12.md)
-1. [13 · Comprensiones](../dias/13.md)
-1. [19 · Archivos y recursos](../dias/19.md)
-1. [21 · Clases de datos](../dias/21.md)
+1. [01 · Valores e identidad](../dias/01_introduccion_a_python/README.md)
+1. [12 · Módulos y rutas](../dias/12_modulos/README.md)
+1. [13 · Comprensiones](../dias/13_comprension_de_listas/README.md)
+1. [19 · Archivos y recursos](../dias/19_manejo_de_archivos/README.md)
+1. [21 · Clases de datos](../dias/21_clases_y_objetos/README.md)
 
 **Prueba de transferencia.** Convierte la lista de dobles en una suma sin materializar resultados intermedios. Usa `sum` con un generador y prueba una entrada vacía.
 

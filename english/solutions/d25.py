@@ -1,7 +1,2 @@
-def invoice(text):
-    import csv
-    from decimal import Decimal
-    from io import StringIO
-
-    rows = csv.DictReader(StringIO(text))
-    return sum((Decimal(x["amount"]) for x in rows), Decimal(0))
+def records(rows):
+    return [{"zone": z, "amount": a} for z, a in rows if a is not None]

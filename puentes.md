@@ -49,7 +49,7 @@ Si únicamente buscas al primero, evita construir la lista entera.
 primero = next((c["nombre"] for c in clientes if c["activo"]), None)
 ```
 
-Los paréntesis crean un generador y next pide un elemento. El segundo argumento evita StopIteration cuando nadie cumple la condición. Practícalo en los días [13](dias/13.md) y [20](dias/20.md).
+Los paréntesis crean un generador y next pide un elemento. El segundo argumento evita StopIteration cuando nadie cumple la condición. Practícalo en los días [13](dias/13_comprension_de_listas/README.md) y [31](dias/31_generadores/README.md).
 
 ## 2. Acumular importes en céntimos
 
@@ -71,7 +71,7 @@ for cliente, importe in [("Ana", 100), ("Ana", 50)]:
 print(dict(totales))  # {'Ana': 150}
 ```
 
-Consultar `totales["Eva"]` inserta la clave con cero. Consultar `totales.get("Eva")` devuelve None y no inserta nada. Decide si una consulta debería alterar el informe del [día 30](dias/30.md).
+Consultar `totales["Eva"]` inserta la clave con cero. Consultar `totales.get("Eva")` devuelve None y no inserta nada. Decide si una consulta debería alterar el informe del [día 30](dias/30_conclusiones_y_proyecto_final/README.md).
 
 ## 3. Traducir hábitos de trabajo
 

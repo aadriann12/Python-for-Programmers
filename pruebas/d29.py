@@ -1,37 +1,16 @@
-import asyncio
 import unittest
 
 from pruebas import cargar
 
-
-async def buscar(i):
-    return i * 2
+f = cargar(29, "route")
 
 
-async def paralelo(funcion):
-    pendientes = 3
-    listos = asyncio.Event()
+class Test29(unittest.TestCase):
+    def test_1(self):
+        self.assertTrue(f("GET", "/status") == (200, {"ok": True}))
 
-    async def esperar(i):
-        nonlocal pendientes
-        pendientes -= 1
-        if not pendientes:
-            listos.set()
-        await listos.wait()
-        return i * 2
+    def test_2(self):
+        self.assertTrue(f("GET", "/other") == (404, {}))
 
-    return await asyncio.wait_for(funcion([3, 1, 3], esperar), timeout=2)
-
-
-consultar = cargar(29, "consultar")
-
-
-class Dia29(unittest.TestCase):
-    def test_sin_consultas(self):
-        self.assertEqual(asyncio.run(consultar([], buscar)), [])
-
-    def test_solapamiento(self):
-        self.assertEqual(asyncio.run(paralelo(consultar)), [6, 2, 6])
-
-    def test_orden_de_entrada(self):
-        self.assertEqual(asyncio.run(consultar([5, 2], buscar)), [10, 4])
+    def test_3(self):
+        self.assertTrue(f("POST", "/status") == (405, {}))

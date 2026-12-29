@@ -1,8 +1,8 @@
-[Home](../README.md) · [Diagnostic](diagnostic.md) · [Day 1](../days/01.md)
+[Home](../README.md) · [Diagnostic](diagnostic.md) · [Day 1](../days/01_introduction_to_python/README.md)
 
 # Your first session
 
-You need Python 3.11 or newer, a terminal and a text editor. Everything uses the standard library. If you only want to read, browse the lessons and expand answers on GitHub.
+You need Python 3.11 or newer, a terminal and a text editor. All automated tests use the standard library. Day 25 includes an optional pandas example. If you only want to read, browse the lessons and expand answers on GitHub.
 
 ## Check your interpreter
 
@@ -25,7 +25,7 @@ Seeing `1/1 challenges passed` confirms that the reference works on your machine
 
 ## Complete a challenge
 
-1. Open [day 1](../days/01.md). Write down your prediction before revealing the output.
+1. Open [day 1](../days/01_introduction_to_python/README.md). Write down your prediction before revealing the output.
 2. Keep the signature in [challenges/d01.py](../challenges/d01.py) and replace `raise NotImplementedError`. In class templates replace `pass` and add any required decorators.
 3. Save and run `python3 study.py 1`.
 4. Read the failed test name and the last traceback line. In `assertEqual(actual, expected)` your result is on the left. Try `python3 study.py 1 --hint` when stuck.
@@ -92,7 +92,7 @@ py -3 -m venv .venv
 | IndentationError | Check blocks and avoid mixing spaces and tabs. |
 | Missing tomllib | Check your terminal's Python version. |
 | Still pending | Save the challenge and remove its placeholder. |
-| Day 29 TimeoutError | Start all requests before waiting for individual results. |
+| Exercise 38 TimeoutError | Start all requests before waiting for individual results. |
 | Passed without doing the exercise | Remove `--solutions`. |
 
-[Choose your track](../README.md#choose-your-language) · [Start day 1](../days/01.md)
+[Choose your track](../README.md#choose-your-language) · [Start day 1](../days/01_introduction_to_python/README.md)

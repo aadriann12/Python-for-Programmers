@@ -38,11 +38,11 @@ Both preserve the input and produce [4, 6]. Rust borrows the elements here. Pyth
 
 ## Your first five lessons
 
-1. [05 · Shared lists](../days/05.md)
-1. [08 · Dictionaries and absence](../days/08.md)
-1. [20 · Generators](../days/20.md)
-1. [22 · Objects and protocols](../days/22.md)
-1. [26 · JSON and pattern matching](../days/26.md)
+1. [05 · Shared lists](../days/05_lists/README.md)
+1. [08 · Dictionaries and absence](../days/08_dictionaries/README.md)
+1. [31 · Generators](../days/31_generators/README.md)
+1. [32 · Objects and protocols](../days/32_objects_and_protocols/README.md)
+1. [35 · JSON and pattern matching](../days/35_json_and_pattern_matching/README.md)
 
 **Transfer exercise.** Run a consumer twice on a list and then twice on the same iterator. Compare results.
 

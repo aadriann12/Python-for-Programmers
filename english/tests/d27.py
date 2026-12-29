@@ -1,33 +1,38 @@
-import sqlite3
 import unittest
 
 from tests import load
 
-db = sqlite3.connect(":memory:")
-db.execute("CREATE TABLE transactions(customer TEXT, amount INTEGER)")
-db.executemany(
-    "INSERT INTO transactions VALUES (?, ?)",
-    [("O'Neil", 10), ("O'Neil", -3), ("Luis", 5)],
-)
+f = load(27, "active")
 
 
-def tearDownModule():
-    db.close()
+class Test27(unittest.TestCase):
+    def test_1(self):
+        from unittest.mock import Mock
 
+        collection = Mock()
+        collection.find.return_value = iter([{"name": "Ada"}, {"name": "Lin"}])
+        empty = Mock()
+        empty.find.return_value = iter([])
+        self.assertTrue(f(collection) == ["Ada", "Lin"])
 
-balance = load(27, "balance")
+    def test_2(self):
+        from unittest.mock import Mock
 
+        collection = Mock()
+        collection.find.return_value = iter([{"name": "Ada"}, {"name": "Lin"}])
+        empty = Mock()
+        empty.find.return_value = iter([])
+        self.assertTrue(f(empty) == [])
 
-class Day27(unittest.TestCase):
-    def test_quotes(self):
-        self.assertEqual(balance(db, "O'Neil"), 7)
+    def test_3(self):
+        from unittest.mock import Mock
 
-    def test_single_customer(self):
-        self.assertEqual(balance(db, "Luis"), 5)
-
-    def test_no_transactions(self):
-        self.assertEqual(balance(db, "Eva"), 0)
-
-    def test_keep_connection(self):
-        balance(db, "Luis")
-        self.assertEqual(db.execute("SELECT 1").fetchone(), (1,))
+        collection = Mock()
+        collection.find.return_value = iter([{"name": "Ada"}, {"name": "Lin"}])
+        empty = Mock()
+        empty.find.return_value = iter([])
+        self.assertTrue(
+            f(collection) == ["Ada", "Lin"]
+            and collection.find.call_args.args
+            == ({"active": True}, {"name": 1, "_id": 0})
+        )

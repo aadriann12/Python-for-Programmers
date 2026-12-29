@@ -39,11 +39,11 @@ Both show zero and false. Direct Python indexing would raise KeyError for the ab
 
 ## Your first five lessons
 
-1. [06 · Unpacking](../days/06.md)
-1. [08 · Dictionaries and absence](../days/08.md)
-1. [17 · Precise exception handling](../days/17.md)
-1. [22 · Objects and protocols](../days/22.md)
-1. [29 · Asynchronous concurrency](../days/29.md)
+1. [06 · Unpacking](../days/06_tuples/README.md)
+1. [08 · Dictionaries and absence](../days/08_dictionaries/README.md)
+1. [17 · Precise exception handling](../days/17_exception_handling/README.md)
+1. [32 · Objects and protocols](../days/32_objects_and_protocols/README.md)
+1. [38 · Asynchronous concurrency](../days/38_asynchronous_concurrency/README.md)
 
 **Transfer exercise.** Write a lookup returning value and presence. Test zero, absence and None.
 

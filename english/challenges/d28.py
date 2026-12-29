@@ -1,8 +1,5 @@
-"""Day 28 · Functions and decorators
-
-Write a decorator that returns None for ValueError and propagates other failures. Preserve metadata and support keyword arguments.
-"""
+"""Return decoded JSON for 200, None for 204 and raise ValueError for other statuses."""
 
 
-def safe(fn):
+def decode(status, body):
     raise NotImplementedError

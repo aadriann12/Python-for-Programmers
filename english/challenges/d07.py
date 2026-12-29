@@ -1,4 +1,4 @@
-"""Day 07 · Sets and permissions
+"""Practice 07 · Sets and permissions
 
 Return a sorted list of unique required permissions absent from current permissions.
 """

@@ -12,18 +12,20 @@ from pathlib import Path
 import tests
 
 ROOT = Path(__file__).resolve().parent
-DAYS = range(1, 31)
+DAYS = range(1, 39)
 
 
 def lesson(day):
-    return (ROOT / f"days/{day:02}.md").read_text(encoding="utf-8")
+    return next((ROOT / "days").glob(f"{day:02}_*/README.md")).read_text(
+        encoding="utf-8"
+    )
 
 
 def incomplete(day):
     template = ROOT / f"challenges/d{day:02}.py"
     return any(
         line.strip() == "raise NotImplementedError"
-        or (day in (21, 22) and line.strip() == "pass")
+        or (day in (21, 32) and line.strip() == "pass")
         for line in template.read_text(encoding="utf-8").splitlines()
     )
 
@@ -44,9 +46,14 @@ def evaluate(day, detailed):
     return "Passed" if passed else "Review", result.testsRun, output.getvalue()
 
 
+def lesson_path(day):
+    root = ROOT
+    return next((root / "days").glob(f"{day:02}_*/README.md")).relative_to(root)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("day", type=int, nargs="?", help="Day from 1 to 30")
+    parser.add_argument("day", type=int, nargs="?", help="Day from 1 to 38")
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument(
         "--solutions", action="store_true", help="Check reference solutions"
@@ -57,7 +64,7 @@ def main():
     modes.add_argument("--hint", action="store_true", help="Show a hint for this day")
     args = parser.parse_args()
     if args.day is not None and args.day not in DAYS:
-        parser.error("Choose a day between 1 and 30")
+        parser.error("Choose a day between 1 and 38")
     if args.hint:
         if args.day is None:
             parser.error("Specify a day, e.g. study.py 5 --hint")
@@ -89,10 +96,10 @@ def main():
     print(f"\n{completed}/{len(days)} challenges passed · {total} tests run")
     if review or pending:
         day = (review or pending)[0]
-        print(f"Open days/{day:02}.md and edit challenges/d{day:02}.py")
+        print(f"Open {lesson_path(day)} and edit challenges/d{day:02}.py")
         print(f"For a hint, run {Path(sys.executable).name} study.py {day} --hint")
     elif args.day and args.day < 30:
-        print(f"Next lesson in days/{args.day + 1:02}.md")
+        print(f"Next lesson in {lesson_path(args.day + 1)}")
     elif not args.solutions:
         print("Practice what you learned in guides/review.md")
     return int(bool(review or (pending and not args.progress)))

@@ -4,9 +4,9 @@
 
 **Learn Python in 30 days through the programming language you already know.** Discover which habits carry over, where your intuition can mislead you and how to write idiomatic Python.
 
-[Start now](days/01.md) · [Choose your language](#choose-your-language) · [Take the diagnostic](guides/diagnostic.md) · [Syllabus](#syllabus) · [Final project](#final-project)
+[Start now](days/01_introduction_to_python/README.md) · [Choose your language](#choose-your-language) · [Take the diagnostic](guides/diagnostic.md) · [Syllabus](#syllabus) · [Final project](#final-project)
 
-**Python 3.11+** · 30 challenges · 109 automated tests · 2 workshops · Standard library only
+**Python 3.11+** · 30 topics + 8 bonus challenges · 133 automated tests · 2 workshops · Optional pandas example
 
 ## What does this print?
 
@@ -31,7 +31,7 @@ board[0][1] = 7
 print(board)  # [[0, 7, 0], [0, 0, 0]]
 ```
 
-Try the [day 5 challenge](days/05.md).
+Try the [day 5 challenge](days/05_lists/README.md).
 
 </details>
 
@@ -52,7 +52,7 @@ Each track compares the same problem in two languages and suggests five lessons 
 ## Your first challenge
 
 1. [Set up Python](guides/start.md) and clone the repository or extract the ZIP from **Code → Download ZIP**.
-2. Open [Equality and identity](days/01.md) and predict the result before revealing it.
+2. Open [Equality and identity](days/01_introduction_to_python/README.md) and predict the result before revealing it.
 3. Replace `raise NotImplementedError` in [challenges/d01.py](challenges/d01.py) with your implementation.
 4. From the repository root, enter the English folder once. Run all English course commands there.
 
@@ -67,60 +67,59 @@ On Windows use `py -3` in place of `python3`. Progress comes from your local fil
 
 ## Syllabus
 
-Each lesson includes a prediction, worked example, challenge, hint, recall question and optional extension.
+The 30 days follow the order of [30 Days of Python](https://github.com/Asabeneh/30-Days-Of-Python). Each topic has its own folder. Exercises 31 through 38 are optional.
 
-### 1. Values and collections
-
-| Lesson | Key question | Challenge |
+| Day and topic | Coverage | Challenge |
 | --- | --- | --- |
-| [01 · Equality and identity](days/01.md) | Why did my copy change? | [Practice](challenges/d01.py) |
-| [02 · The disappearing zero](days/02.md) | When does zero mean something different from missing? | [Practice](challenges/d02.py) |
-| [03 · Division and remainder](days/03.md) | Which day contains the minute before midnight? | [Practice](challenges/d03.py) |
-| [04 · Text and slicing](days/04.md) | How can you mask a code without calculating offsets? | [Practice](challenges/d04.py) |
-| [05 · Shared lists](days/05.md) | How do you build independent rows? | [Practice](challenges/d05.py) |
-| [06 · Unpacking](days/06.md) | How do you separate variable-length fields? | [Practice](challenges/d06.py) |
-| [07 · Sets and permissions](days/07.md) | Which permissions are missing? | [Practice](challenges/d07.py) |
-| [08 · Dictionaries and absence](days/08.md) | How do you distinguish a missing key from an explicit value? | [Practice](challenges/d08.py) |
-| [09 · Chained comparisons](days/09.md) | Why can a valid Python index be invalid in your API? | [Practice](challenges/d09.py) |
-| [10 · Iteration without counters](days/10.md) | How do you catch misaligned columns? | [Practice](challenges/d10.py) |
+| [01 · Introduction to Python](days/01_introduction_to_python/README.md) | Interpreter, scripts, names and identity | [Practice](challenges/d01.py) |
+| [02 · Variables and built-in functions](days/02_variables_and_built_in_functions/README.md) | Assignment, types, conversion and defaults | [Practice](challenges/d02.py) |
+| [03 · Operators](days/03_operators/README.md) | Arithmetic, comparison and logic | [Practice](challenges/d03.py) |
+| [04 · Strings](days/04_strings/README.md) | Unicode, methods, formatting and slices | [Practice](challenges/d04.py) |
+| [05 · Lists](days/05_lists/README.md) | Indexing, mutation and copying | [Practice](challenges/d05.py) |
+| [06 · Tuples](days/06_tuples/README.md) | Immutability, packing and unpacking | [Practice](challenges/d06.py) |
+| [07 · Sets](days/07_sets/README.md) | Uniqueness, membership and operations | [Practice](challenges/d07.py) |
+| [08 · Dictionaries](days/08_dictionaries/README.md) | Keys, values and safe lookups | [Practice](challenges/d08.py) |
+| [09 · Conditionals](days/09_conditionals/README.md) | Branches, short-circuiting and bounds | [Practice](challenges/d09.py) |
+| [10 · Loops](days/10_loops/README.md) | for, while, range, enumerate and zip | [Practice](challenges/d10.py) |
+| [11 · Functions](days/11_functions/README.md) | Parameters, returns and optional arguments | [Practice](challenges/d11.py) |
+| [12 · Modules](days/12_modules/README.md) | Imports, standard library and paths | [Practice](challenges/d12.py) |
+| [13 · List comprehensions](days/13_list_comprehensions/README.md) | Transformation, filtering and expressions | [Practice](challenges/d13.py) |
+| [14 · Higher-order functions](days/14_higher_order_functions/README.md) | Callbacks, lambda, map, filter and sorted | [Practice](challenges/d14.py) |
+| [15 · Python type errors](days/15_python_type_errors/README.md) | TypeError, conversion and validation | [Practice](challenges/d15.py) |
+| [16 · Date and time](days/16_date_and_time/README.md) | datetime, intervals and time zones | [Practice](challenges/d16.py) |
+| [17 · Exception handling](days/17_exception_handling/README.md) | try, except, else, finally and raise | [Practice](challenges/d17.py) |
+| [18 · Regular expressions](days/18_regular_expressions/README.md) | Patterns, search and validation | [Practice](challenges/d18.py) |
+| [19 · File handling](days/19_file_handling/README.md) | Opening, reading, writing and closing | [Practice](challenges/d19.py) |
+| [20 · Python package manager](days/20_python_package_manager/README.md) | pip, dependencies and pyproject.toml | [Practice](challenges/d20.py) |
+| [21 · Classes and objects](days/21_classes_and_objects/README.md) | Instances, attributes, methods and dataclasses | [Practice](challenges/d21.py) |
+| [22 · Web scraping](days/22_web_scraping/README.md) | HTML, tags and attributes | [Practice](challenges/d22.py) |
+| [23 · Virtual environments](days/23_virtual_environments/README.md) | venv, activation and interpreters | [Practice](challenges/d23.py) |
+| [24 · Statistics](days/24_statistics/README.md) | Mean, median and outliers | [Practice](challenges/d24.py) |
+| [25 · Pandas](days/25_pandas/README.md) | DataFrames, selection and grouping | [Practice](challenges/d25.py) |
+| [26 · Python web development](days/26_python_web_development/README.md) | HTTP, routes and HTML | [Practice](challenges/d26.py) |
+| [27 · Python with MongoDB](days/27_python_with_mongodb/README.md) | Documents, collections and queries | [Practice](challenges/d27.py) |
+| [28 · Consuming APIs](days/28_consuming_apis/README.md) | Requests, HTTP status and JSON | [Practice](challenges/d28.py) |
+| [29 · Building APIs](days/29_building_apis/README.md) | Endpoints, methods and responses | [Practice](challenges/d29.py) |
+| [30 · Conclusions and final project](days/30_conclusions_and_final_project/README.md) | Integration, validation and review | [Practice](challenges/d30.py) |
 
-[Workshop 1 · Access audit](guides/review.md#workshop-1)
+[Review workshops](guides/review.md)
 
-### 2. Functions and data streams
+### Bonus challenges
 
-| Lesson | Key question | Challenge |
+| Day and topic | Coverage | Challenge |
 | --- | --- | --- |
-| [11 · Mutable defaults](days/11.md) | Why does a function remember earlier calls? | [Practice](challenges/d11.py) |
-| [12 · Modules and paths](days/12.md) | How do you separate reusable code from startup? | [Practice](challenges/d12.py) |
-| [13 · Comprehensions](days/13.md) | How do you translate filter and map? | [Practice](challenges/d13.py) |
-| [14 · Stable sorting](days/14.md) | How do you mix ascending and descending order? | [Practice](challenges/d14.py) |
-| [15 · Runtime types](days/15.md) | What does a type annotation guarantee? | [Practice](challenges/d15.py) |
-| [16 · Time zones](days/16.md) | How do you compare events across time zones? | [Practice](challenges/d16.py) |
-| [17 · Precise exception handling](days/17.md) | Which exceptions belong in your contract? | [Practice](challenges/d17.py) |
-| [18 · Whole-string regex validation](days/18.md) | Does your pattern validate the whole identifier? | [Practice](challenges/d18.py) |
-| [19 · Files and resources](days/19.md) | How do you read large files and close them reliably? | [Practice](challenges/d19.py) |
-| [20 · Generators](days/20.md) | How do you handle a stream of unknown size? | [Practice](challenges/d20.py) |
-
-[Workshop 2 · Sensor readings](guides/review.md#workshop-2)
-
-### 3. Models and applications
-
-| Lesson | Key question | Challenge |
-| --- | --- | --- |
-| [21 · Data classes](days/21.md) | Does every model need a handwritten constructor? | [Practice](challenges/d21.py) |
-| [22 · Objects and protocols](days/22.md) | What makes an object work in a loop? | [Practice](challenges/d22.py) |
-| [23 · Environments and packages](days/23.md) | Which interpreter actually runs your project? | [Practice](challenges/d23.py) |
-| [24 · Counting events](days/24.md) | How do you count events and resolve ties? | [Practice](challenges/d24.py) |
-| [25 · CSV and money](days/25.md) | How do you sum amounts when text contains commas? | [Practice](challenges/d25.py) |
-| [26 · JSON and pattern matching](days/26.md) | How do you dispatch JSON events? | [Practice](challenges/d26.py) |
-| [27 · SQLite parameters](days/27.md) | Where does a query end and its data begin? | [Practice](challenges/d27.py) |
-| [28 · Functions and decorators](days/28.md) | How do you add behavior across functions? | [Practice](challenges/d28.py) |
-| [29 · Asynchronous concurrency](days/29.md) | How can waits overlap while preserving input order? | [Practice](challenges/d29.py) |
-| [30 · Final project · Order report](days/30.md) | How do you turn orders into a reliable report? | [Practice](challenges/d30.py) |
+| [31 · Generators](days/31_generators/README.md) | Optional | [Practice](challenges/d31.py) |
+| [32 · Objects and protocols](days/32_objects_and_protocols/README.md) | Optional | [Practice](challenges/d32.py) |
+| [33 · Counting events](days/33_counting_events/README.md) | Optional | [Practice](challenges/d33.py) |
+| [34 · CSV and money](days/34_csv_and_money/README.md) | Optional | [Practice](challenges/d34.py) |
+| [35 · JSON and pattern matching](days/35_json_and_pattern_matching/README.md) | Optional | [Practice](challenges/d35.py) |
+| [36 · SQLite parameters](days/36_sqlite_parameters/README.md) | Optional | [Practice](challenges/d36.py) |
+| [37 · Functions and decorators](days/37_functions_and_decorators/README.md) | Optional | [Practice](challenges/d37.py) |
+| [38 · Asynchronous concurrency](days/38_asynchronous_concurrency/README.md) | Optional | [Practice](challenges/d38.py) |
 
 ## Final project
 
-Build a [command-line tool](days/30.md) to read JSON Lines orders, group amounts in cents and count invalid records without interrupting processing. Try the [sample file](data/orders.jsonl) from day one.
+Build a [command-line tool](days/30_conclusions_and_final_project/README.md) to read JSON Lines orders, group amounts in cents and count invalid records without interrupting processing. Try the [sample file](data/orders.jsonl) from day one.
 
 ```bash
 python3 cli.py data/orders.jsonl --solution

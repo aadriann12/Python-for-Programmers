@@ -1,6 +1,15 @@
-class Lote:
-    def __init__(self, datos):
-        self.datos = tuple(datos)
+def links(html):
+    from html.parser import HTMLParser
 
-    def __iter__(self):
-        return iter(self.datos)
+    result = []
+
+    class Parser(HTMLParser):
+        def handle_starttag(self, tag, attrs):
+            url = dict(attrs).get("href")
+            if tag == "a" and url:
+                result.append(url)
+
+    parser = Parser()
+    parser.feed(html)
+    parser.close()
+    return result

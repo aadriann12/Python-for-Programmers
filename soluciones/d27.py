@@ -1,3 +1,3 @@
-def saldo(db, cliente):
-    sql = "SELECT COALESCE(SUM(importe), 0) FROM movimientos WHERE cliente = ?"
-    return db.execute(sql, (cliente,)).fetchone()[0]
+def active(collection):
+    rows = collection.find({"active": True}, {"name": 1, "_id": 0})
+    return [row["name"] for row in rows]

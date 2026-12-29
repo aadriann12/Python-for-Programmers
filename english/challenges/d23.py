@@ -1,8 +1,5 @@
-"""Day 23 · Environments and packages
-
-Use tomllib to read project.name from TOML text. Propagate KeyError if missing.
-"""
+"""Detect a venv from the two sys prefixes."""
 
 
-def project_name(text):
+def in_venv(prefix, base_prefix):
     raise NotImplementedError

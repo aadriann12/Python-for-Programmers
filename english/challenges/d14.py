@@ -1,4 +1,4 @@
-"""Day 14 · Stable sorting
+"""Practice 14 · Stable sorting
 
 Sort (name, points) pairs by descending points then ascending name without changing the input.
 """

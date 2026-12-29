@@ -2,16 +2,15 @@ import unittest
 
 from pruebas import cargar
 
-proyecto = cargar(23, "proyecto")
+f = cargar(23, "in_venv")
 
 
-class Dia23(unittest.TestCase):
-    def test_nombre(self):
-        self.assertEqual(proyecto('[project]\nname="curso"'), "curso")
+class Test23(unittest.TestCase):
+    def test_1(self):
+        self.assertTrue(f("/env", "/usr") is True)
 
-    def test_sin_nombre(self):
-        with self.assertRaises(KeyError):
-            proyecto("[project]")
+    def test_2(self):
+        self.assertTrue(f("/usr", "/usr") is False)
 
-    def test_campos_homonimos(self):
-        self.assertEqual(proyecto('name="raiz"\n[project]\nname="app"'), "app")
+    def test_3(self):
+        self.assertTrue(f("C:/v", "C:/Python") is True)

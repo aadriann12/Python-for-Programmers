@@ -1,4 +1,4 @@
-"""Día 05 · Listas compartidas
+"""Práctica 05 · Listas compartidas
 
 Crea n listas vacías independientes. Prueba a modificar solo la primera.
 """

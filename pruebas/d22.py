@@ -2,20 +2,15 @@ import unittest
 
 from pruebas import cargar
 
-Lote = cargar(22, "Lote")
+f = cargar(22, "links")
 
 
-class Dia22(unittest.TestCase):
-    def test_vacio(self):
-        self.assertEqual(list(Lote([])), [])
+class Test22(unittest.TestCase):
+    def test_1(self):
+        self.assertTrue(f('<a href="/a">A</a><a href="/a">B</a>') == ["/a", "/a"])
 
-    def test_segundo_recorrido(self):
-        lote = Lote(iter([1, 2]))
-        self.assertEqual(list(lote), [1, 2])
-        self.assertEqual(list(lote), [1, 2])
+    def test_2(self):
+        self.assertTrue(f('<a>Hi</a><img href="b">') == [])
 
-    def test_instantanea(self):
-        datos = [1]
-        lote = Lote(datos)
-        datos.append(2)
-        self.assertEqual(list(lote), [1])
+    def test_3(self):
+        self.assertTrue(f('<A HREF="a"></A><a href=""></a>') == ["a"])

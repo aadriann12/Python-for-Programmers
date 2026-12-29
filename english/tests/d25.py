@@ -1,18 +1,19 @@
 import unittest
-from decimal import Decimal
 
 from tests import load
 
-invoice = load(25, "invoice")
+f = load(25, "records")
 
 
-class Day25(unittest.TestCase):
-    def test_commas_and_decimals(self):
-        self.assertEqual(invoice('name,amount\n"a,b",0.1\nc,0.2'), Decimal("0.3"))
+class Test25(unittest.TestCase):
+    def test_1(self):
+        self.assertTrue(f([("A", 0), ("B", None)]) == [{"zone": "A", "amount": 0}])
 
-    def test_empty(self):
-        self.assertIsInstance(invoice("amount"), Decimal)
-        self.assertEqual(invoice("amount"), Decimal(0))
+    def test_2(self):
+        self.assertTrue(f([]) == [])
 
-    def test_decimal_type(self):
-        self.assertIsInstance(invoice("amount\n2.00"), Decimal)
+    def test_3(self):
+        self.assertTrue(
+            f([("B", 4), ("B", 2)])
+            == [{"zone": "B", "amount": 4}, {"zone": "B", "amount": 2}]
+        )

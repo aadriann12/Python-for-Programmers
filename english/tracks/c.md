@@ -36,11 +36,11 @@ Modern C prints −2 −1. Python prints −3 2. In both languages multiplying t
 
 ## Your first five lessons
 
-1. [03 · Division and remainder](../days/03.md)
-1. [04 · Text and slicing](../days/04.md)
-1. [09 · Chained comparisons](../days/09.md)
-1. [17 · Precise exception handling](../days/17.md)
-1. [19 · Files and resources](../days/19.md)
+1. [03 · Division and remainder](../days/03_operators/README.md)
+1. [04 · Text and slicing](../days/04_strings/README.md)
+1. [09 · Chained comparisons](../days/09_conditionals/README.md)
+1. [17 · Precise exception handling](../days/17_exception_handling/README.md)
+1. [19 · Files and resources](../days/19_file_handling/README.md)
 
 **Transfer exercise.** Compare UTF-8 byte length with code-point length for accented text and emoji.
 

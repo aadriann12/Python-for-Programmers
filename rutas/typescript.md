@@ -45,11 +45,11 @@ Ambos producen `ADA`. Un `TypedDict` documenta las claves para herramientas de t
 
 ## Tus primeras cinco lecciones
 
-1. [08 · Diccionarios y ausencia](../dias/08.md)
-1. [15 · Tipos en ejecución](../dias/15.md)
-1. [21 · Clases de datos](../dias/21.md)
-1. [26 · JSON y patrones](../dias/26.md)
-1. [29 · Concurrencia asíncrona](../dias/29.md)
+1. [08 · Diccionarios y ausencia](../dias/08_diccionarios/README.md)
+1. [15 · Tipos en ejecución](../dias/15_errores_de_tipo/README.md)
+1. [21 · Clases de datos](../dias/21_clases_y_objetos/README.md)
+1. [35 · JSON y patrones](../dias/35_json_y_patrones/README.md)
+1. [38 · Concurrencia asíncrona](../dias/38_concurrencia_asincrona/README.md)
 
 **Prueba de transferencia.** Añade un alias opcional y otro campo obligatorio que pueda ser nulo. Prueba los dos tipos de ausencia sin usar un analizador estático.
 

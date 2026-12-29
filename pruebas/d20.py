@@ -2,18 +2,16 @@ import unittest
 
 from pruebas import cargar
 
-positivos = cargar(20, "positivos")
+proyecto = cargar(20, "proyecto")
 
 
 class Dia20(unittest.TestCase):
-    def test_filtrado(self):
-        self.assertEqual(list(positivos([-1, 0, 2, 4])), [2, 4])
+    def test_nombre(self):
+        self.assertEqual(proyecto('[project]\nname="curso"'), "curso")
 
-    def test_iterador(self):
-        self.assertEqual(next(positivos(iter([-2, 3]))), 3)
+    def test_sin_nombre(self):
+        with self.assertRaises(KeyError):
+            proyecto("[project]")
 
-    def test_consumo_perezoso(self):
-        self.assertEqual(next(positivos(int(x) for x in ["1", "fallo"])), 1)
-
-    def test_sin_positivos(self):
-        self.assertEqual(list(positivos([0, -2])), [])
+    def test_campos_homonimos(self):
+        self.assertEqual(proyecto('name="raiz"\n[project]\nname="app"'), "app")

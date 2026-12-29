@@ -34,11 +34,11 @@ Both examples print 0 3. To translate nullish coalescing, check explicitly for N
 
 ## Your first five lessons
 
-1. [02 · The disappearing zero](../days/02.md)
-1. [08 · Dictionaries and absence](../days/08.md)
-1. [11 · Mutable defaults](../days/11.md)
-1. [13 · Comprehensions](../days/13.md)
-1. [29 · Asynchronous concurrency](../days/29.md)
+1. [02 · The disappearing zero](../days/02_variables_and_built_in_functions/README.md)
+1. [08 · Dictionaries and absence](../days/08_dictionaries/README.md)
+1. [11 · Mutable defaults](../days/11_functions/README.md)
+1. [13 · Comprehensions](../days/13_list_comprehensions/README.md)
+1. [38 · Asynchronous concurrency](../days/38_asynchronous_concurrency/README.md)
 
 **Transfer exercise.** Translate a filter, map and find chain using next on a generator. Choose a fallback for no matches.
 

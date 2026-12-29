@@ -2,18 +2,15 @@ import unittest
 
 from pruebas import cargar
 
-frecuente = cargar(24, "frecuente")
+f = cargar(24, "summary")
 
 
-class Dia24(unittest.TestCase):
-    def test_empate(self):
-        self.assertEqual(frecuente(["b", "a", "a", "b"]), "b")
+class Test24(unittest.TestCase):
+    def test_1(self):
+        self.assertTrue(f([1, 2, 9]) == (4, 2))
 
-    def test_vacio(self):
-        self.assertIs(frecuente([]), None)
+    def test_2(self):
+        self.assertTrue(f([1, 4]) == (2.5, 2.5))
 
-    def test_caracteres(self):
-        self.assertEqual(frecuente("abb"), "b")
-
-    def test_iterador(self):
-        self.assertEqual(frecuente(iter([2, 1, 1])), 1)
+    def test_3(self):
+        self.assertTrue(f([]) is None)

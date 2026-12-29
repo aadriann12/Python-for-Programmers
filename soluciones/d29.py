@@ -1,4 +1,6 @@
-async def consultar(ids, buscar):
-    import asyncio
-
-    return await asyncio.gather(*(buscar(i) for i in ids))
+def route(method, path):
+    if path != "/status":
+        return 404, {}
+    if method != "GET":
+        return 405, {}
+    return 200, {"ok": True}

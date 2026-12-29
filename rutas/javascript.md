@@ -34,11 +34,11 @@ Ambos imprimen `0 3`. En una traducción de `??` usa una prueba explícita de au
 
 ## Tus primeras cinco lecciones
 
-1. [02 · El cero que desaparece](../dias/02.md)
-1. [08 · Diccionarios y ausencia](../dias/08.md)
-1. [11 · Argumentos mutables](../dias/11.md)
-1. [13 · Comprensiones](../dias/13.md)
-1. [29 · Concurrencia asíncrona](../dias/29.md)
+1. [02 · El cero que desaparece](../dias/02_variables_y_funciones_integradas/README.md)
+1. [08 · Diccionarios y ausencia](../dias/08_diccionarios/README.md)
+1. [11 · Argumentos mutables](../dias/11_funciones/README.md)
+1. [13 · Comprensiones](../dias/13_comprension_de_listas/README.md)
+1. [38 · Concurrencia asíncrona](../dias/38_concurrencia_asincrona/README.md)
 
 **Prueba de transferencia.** Reescribe una cadena `filter`, `map` y `find` con `next` sobre un generador. Usa una entrada sin coincidencias para elegir el valor alternativo.
 

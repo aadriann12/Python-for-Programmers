@@ -1,4 +1,4 @@
-"""Day 01 · Equality and identity
+"""Practice 01 · Equality and identity
 
 Return a pair of booleans indicating equality and identity, in that order.
 """

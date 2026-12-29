@@ -1,8 +1,5 @@
-"""Day 29 · Asynchronous concurrency
-
-Write an async function calling fetch concurrently for every ID. Return a list in input order including duplicates.
-"""
+"""Return a status and dictionary pair. GET /status returns 200 and {"ok": True}. Use 404 for an unknown path and 405 for an unsupported method, both with empty dictionaries."""
 
 
-async def fetch_all(ids, fetch):
+def route(method, path):
     raise NotImplementedError

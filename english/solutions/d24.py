@@ -1,5 +1,6 @@
-def most_frequent(events):
-    from collections import Counter
+def summary(values):
+    from statistics import mean, median
 
-    pairs = Counter(events).most_common(1)
-    return pairs[0][0] if pairs else None
+    if not values:
+        return None
+    return mean(values), median(values)

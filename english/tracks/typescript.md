@@ -45,11 +45,11 @@ Both print ADA. A TypedDict documents keys for static tools. The runtime object 
 
 ## Your first five lessons
 
-1. [08 · Dictionaries and absence](../days/08.md)
-1. [15 · Runtime types](../days/15.md)
-1. [21 · Data classes](../days/21.md)
-1. [26 · JSON and pattern matching](../days/26.md)
-1. [29 · Asynchronous concurrency](../days/29.md)
+1. [08 · Dictionaries and absence](../days/08_dictionaries/README.md)
+1. [15 · Runtime types](../days/15_python_type_errors/README.md)
+1. [21 · Data classes](../days/21_classes_and_objects/README.md)
+1. [35 · JSON and pattern matching](../days/35_json_and_pattern_matching/README.md)
+1. [38 · Asynchronous concurrency](../days/38_asynchronous_concurrency/README.md)
 
 **Transfer exercise.** Add an optional alias and a required nullable field. Test both forms of absence at runtime.
 

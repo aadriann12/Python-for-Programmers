@@ -1,8 +1,5 @@
-"""Day 26 · JSON and pattern matching
-
-For a JSON object with type "signup" and a string name, return the name. Return None for other valid shapes and propagate syntax errors.
-"""
+"""Return an h1 heading containing the HTML-escaped name."""
 
 
-def event(text):
+def page(name):
     raise NotImplementedError

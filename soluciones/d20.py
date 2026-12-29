@@ -1,4 +1,4 @@
-def positivos(numeros):
-    for n in numeros:
-        if n > 0:
-            yield n
+def proyecto(texto):
+    import tomllib
+
+    return tomllib.loads(texto)["project"]["name"]

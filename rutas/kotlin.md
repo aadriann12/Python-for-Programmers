@@ -36,11 +36,11 @@ El valor sigue siendo cero. El operador Elvis selecciona el valor alternativo si
 
 ## Tus primeras cinco lecciones
 
-1. [02 · El cero que desaparece](../dias/02.md)
-1. [05 · Listas compartidas](../dias/05.md)
-1. [11 · Argumentos mutables](../dias/11.md)
-1. [15 · Tipos en ejecución](../dias/15.md)
-1. [21 · Clases de datos](../dias/21.md)
+1. [02 · El cero que desaparece](../dias/02_variables_y_funciones_integradas/README.md)
+1. [05 · Listas compartidas](../dias/05_listas/README.md)
+1. [11 · Argumentos mutables](../dias/11_funciones/README.md)
+1. [15 · Tipos en ejecución](../dias/15_errores_de_tipo/README.md)
+1. [21 · Clases de datos](../dias/21_clases_y_objetos/README.md)
 
 **Prueba de transferencia.** Modela un producto con nombre y precio. Genera una copia con otro precio y verifica que el primer producto no cambió.
 

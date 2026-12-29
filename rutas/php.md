@@ -34,11 +34,11 @@ Ambos muestran primero falso y luego verdadero. Una clave puede existir y conten
 
 ## Tus primeras cinco lecciones
 
-1. [02 · El cero que desaparece](../dias/02.md)
-1. [05 · Listas compartidas](../dias/05.md)
-1. [08 · Diccionarios y ausencia](../dias/08.md)
-1. [20 · Generadores](../dias/20.md)
-1. [27 · SQLite y parámetros](../dias/27.md)
+1. [02 · El cero que desaparece](../dias/02_variables_y_funciones_integradas/README.md)
+1. [05 · Listas compartidas](../dias/05_listas/README.md)
+1. [08 · Diccionarios y ausencia](../dias/08_diccionarios/README.md)
+1. [31 · Generadores](../dias/31_generadores/README.md)
+1. [36 · SQLite y parámetros](../dias/36_sqlite_y_parametros/README.md)
 
 **Prueba de transferencia.** Migra una consulta PDO con un parámetro de texto a SQLite. Prueba un apellido que contenga una comilla.
 

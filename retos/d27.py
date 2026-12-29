@@ -1,8 +1,5 @@
-"""Día 27 · SQLite y parámetros
-
-En movimientos(cliente TEXT, importe INTEGER), suma importes del cliente exacto o devuelve 0. Usa parámetros y deja abierta la conexión recibida.
-"""
+"""Consulta los documentos con active igual a True. Proyecta solo name, excluye _id y devuelve la lista de nombres en el orden recibido."""
 
 
-def saldo(db, cliente):
+def active(collection):
     raise NotImplementedError

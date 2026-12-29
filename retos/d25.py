@@ -1,8 +1,5 @@
-"""Día 25 · CSV y dinero
-
-Suma la columna importe de un CSV con cabecera. Devuelve Decimal incluso sin filas.
-"""
+"""Prepara una lista de diccionarios para DataFrame.from_records. Cada pareja contiene zone y amount. Omite importes None y conserva ceros."""
 
 
-def factura(texto):
+def records(rows):
     raise NotImplementedError

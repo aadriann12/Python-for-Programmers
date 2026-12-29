@@ -1,8 +1,8 @@
-"""Día 20 · Generadores
+"""Práctica 20 · Entornos y paquetes
 
-Genera solo los números mayores que cero bajo demanda. La entrada puede ser infinita.
+Usa tomllib para leer project.name de una cadena TOML. Propaga KeyError si falta. Prueba también python3 -m venv .venv desde la raíz.
 """
 
 
-def positivos(numeros):
+def proyecto(texto):
     raise NotImplementedError

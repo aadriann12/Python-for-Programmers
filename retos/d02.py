@@ -1,4 +1,4 @@
-"""Día 02 · El cero que desaparece
+"""Práctica 02 · El cero que desaparece
 
 Usa 20 solo si llega None. Conserva el cero.
 """

@@ -49,7 +49,7 @@ For the first match, avoid building the entire list.
 first = next((c["name"] for c in customers if c["active"]), None)
 ```
 
-The parentheses create a generator and next requests one item. The default avoids StopIteration when nobody matches. Practice on days [13](days/13.md) and [20](days/20.md).
+The parentheses create a generator and next requests one item. The default avoids StopIteration when nobody matches. Practice on days [13](days/13_list_comprehensions/README.md) and [31](days/31_generators/README.md).
 
 ## 2. Accumulate amounts in cents
 
@@ -71,7 +71,7 @@ for customer, amount in [("Ana", 100), ("Ana", 50)]:
 print(dict(totals))
 ```
 
-Reading `totals["Eva"]` inserts a zero. Calling `totals.get("Eva")` returns None without insertion. Decide if a lookup should change the [final report](days/30.md).
+Reading `totals["Eva"]` inserts a zero. Calling `totals.get("Eva")` returns None without insertion. Decide if a lookup should change the [final report](days/30_conclusions_and_final_project/README.md).
 
 ## 3. Everyday operations
 

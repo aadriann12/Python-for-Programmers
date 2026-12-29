@@ -1,8 +1,5 @@
-"""Day 27 · SQLite parameters
-
-Sum amount for one exact customer in transactions(customer TEXT, amount INTEGER). Return zero if absent. Bind parameters and leave the connection open.
-"""
+"""Find documents with active equal to True. Project only name, exclude _id and return names in cursor order."""
 
 
-def balance(db, customer):
+def active(collection):
     raise NotImplementedError

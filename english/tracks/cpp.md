@@ -42,11 +42,11 @@ The original C++ vector retains size 1. Python's list grows to 2. Use a.copy() f
 
 ## Your first five lessons
 
-1. [01 · Equality and identity](../days/01.md)
-1. [05 · Shared lists](../days/05.md)
-1. [19 · Files and resources](../days/19.md)
-1. [20 · Generators](../days/20.md)
-1. [22 · Objects and protocols](../days/22.md)
+1. [01 · Equality and identity](../days/01_introduction_to_python/README.md)
+1. [05 · Shared lists](../days/05_lists/README.md)
+1. [19 · Files and resources](../days/19_file_handling/README.md)
+1. [31 · Generators](../days/31_generators/README.md)
+1. [32 · Objects and protocols](../days/32_objects_and_protocols/README.md)
 
 **Transfer exercise.** Compare copy.copy and copy.deepcopy after changing an inner list.
 

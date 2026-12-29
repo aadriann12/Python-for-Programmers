@@ -1,4 +1,4 @@
-"""Day 19 · Files and resources
+"""Practice 19 · Files and resources
 
 Count lines containing at least one non-whitespace character. Read UTF-8 and propagate FileNotFoundError.
 """

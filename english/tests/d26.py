@@ -2,22 +2,15 @@ import unittest
 
 from tests import load
 
-event = load(26, "event")
+f = load(26, "page")
 
 
-class Day26(unittest.TestCase):
-    def test_signup(self):
-        self.assertEqual(event('{"type":"signup","name":"Ana","id":1}'), "Ana")
+class Test26(unittest.TestCase):
+    def test_1(self):
+        self.assertTrue(f("Ada") == "<h1>Ada</h1>")
 
-    def test_wrong_type(self):
-        self.assertIs(event('{"type":"signup","name":3}'), None)
+    def test_2(self):
+        self.assertTrue(f("<b>") == "<h1>&lt;b&gt;</h1>")
 
-    def test_list(self):
-        self.assertIs(event("[]"), None)
-
-    def test_syntax(self):
-        with self.assertRaises(ValueError):
-            event("{")
-
-    def test_other_event(self):
-        self.assertIsNone(event('{"type":"remove","name":"Eva"}'))
+    def test_3(self):
+        self.assertTrue(f("A & B") == "<h1>A &amp; B</h1>")

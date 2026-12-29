@@ -2,22 +2,16 @@ import unittest
 
 from tests import load
 
-safe = load(28, "safe")
+f = load(28, "decode")
 
 
-class Day28(unittest.TestCase):
-    def test_invalid(self):
-        self.assertIs(safe(int)("x"), None)
+class Test28(unittest.TestCase):
+    def test_1(self):
+        self.assertTrue(f(200, '{"ok":true}') == {"ok": True})
 
-    def test_keyword(self):
-        self.assertEqual(safe(int)("11", base=2), 3)
+    def test_2(self):
+        self.assertTrue(f(204, "") is None)
 
-    def test_metadata(self):
-        self.assertEqual(safe(len).__name__, "len")
-
-    def test_propagate_type(self):
-        with self.assertRaises(TypeError):
-            safe(int)(None)
-
-    def test_preserve_result(self):
-        self.assertEqual(safe(sum)([1, 2], 3), 6)
+    def test_3(self):
+        with self.assertRaises(ValueError):
+            f(404, "{}")

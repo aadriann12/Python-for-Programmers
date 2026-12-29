@@ -1,11 +1,8 @@
-def seguro(fn):
-    from functools import wraps
+def decode(status, body):
+    import json
 
-    @wraps(fn)
-    def ejecutar(*args, **kwargs):
-        try:
-            return fn(*args, **kwargs)
-        except ValueError:
-            return None
-
-    return ejecutar
+    if status == 204:
+        return None
+    if status != 200:
+        raise ValueError(status)
+    return json.loads(body)

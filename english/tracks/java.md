@@ -36,11 +36,11 @@ The Java 17 JShell fragment and Python both produce [6, 10]. The comprehension c
 
 ## Your first five lessons
 
-1. [01 · Equality and identity](../days/01.md)
-1. [12 · Modules and paths](../days/12.md)
-1. [13 · Comprehensions](../days/13.md)
-1. [19 · Files and resources](../days/19.md)
-1. [21 · Data classes](../days/21.md)
+1. [01 · Equality and identity](../days/01_introduction_to_python/README.md)
+1. [12 · Modules and paths](../days/12_modules/README.md)
+1. [13 · Comprehensions](../days/13_list_comprehensions/README.md)
+1. [19 · Files and resources](../days/19_file_handling/README.md)
+1. [21 · Data classes](../days/21_classes_and_objects/README.md)
 
 **Transfer exercise.** Sum the doubled values using a generator without building a list. Test empty input.
 

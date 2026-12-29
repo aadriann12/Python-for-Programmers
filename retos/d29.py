@@ -1,8 +1,5 @@
-"""Día 29 · Concurrencia asíncrona
-
-Escribe una función async que ejecute buscar(id) de forma concurrente para cada id y devuelva una lista en orden, incluidos duplicados.
-"""
+"""Devuelve una pareja de estado y diccionario. GET /status responde 200 y {"ok": True}. Para ruta desconocida usa 404 y para método incorrecto usa 405, ambos con diccionario vacío."""
 
 
-async def consultar(ids, buscar):
+def route(method, path):
     raise NotImplementedError

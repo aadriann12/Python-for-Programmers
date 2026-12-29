@@ -42,7 +42,7 @@ El conjunto de requisitos se construye una vez, incluso si llega como generador.
 
 </details>
 
-Pistas en [conjuntos](../dias/07.md), [diccionarios](../dias/08.md) e [iteración](../dias/10.md). Continúa en el [día 11](../dias/11.md).
+Pistas en [conjuntos](../dias/07_conjuntos/README.md), [diccionarios](../dias/08_diccionarios/README.md) e [iteración](../dias/10_bucles/README.md). Continúa en el [día 11](../dias/11_funciones/README.md).
 
 ## Taller 2
 
@@ -86,11 +86,11 @@ def lecturas(lineas):
 
 </details>
 
-Pistas en [excepciones](../dias/17.md) y [generadores](../dias/20.md). Continúa en el [día 21](../dias/21.md).
+Pistas en [excepciones](../dias/17_manejo_de_excepciones/README.md) y [generadores](../dias/31_generadores/README.md). Continúa en el [día 21](../dias/21_clases_y_objetos/README.md).
 
 ## Revisión del proyecto final
 
-Antes de dar por terminado el [informe de pedidos](../dias/30.md), comprueba estos puntos.
+Antes de dar por terminado el [informe de pedidos](../dias/30_conclusiones_y_proyecto_final/README.md), comprueba estos puntos.
 
 - [ ] Puedo explicar por qué un cliente con importe cero debe figurar en la salida.
 - [ ] Distingo un error de sintaxis JSON de un documento válido con forma incorrecta.

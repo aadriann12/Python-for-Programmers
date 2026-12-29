@@ -34,11 +34,11 @@ En Ruby se conservan el cero, la cadena vacía, el array vacío y el dos. En Pyt
 
 ## Tus primeras cinco lecciones
 
-1. [02 · El cero que desaparece](../dias/02.md)
-1. [13 · Comprensiones](../dias/13.md)
-1. [15 · Tipos en ejecución](../dias/15.md)
-1. [20 · Generadores](../dias/20.md)
-1. [28 · Funciones y decoradores](../dias/28.md)
+1. [02 · El cero que desaparece](../dias/02_variables_y_funciones_integradas/README.md)
+1. [13 · Comprensiones](../dias/13_comprension_de_listas/README.md)
+1. [15 · Tipos en ejecución](../dias/15_errores_de_tipo/README.md)
+1. [31 · Generadores](../dias/31_generadores/README.md)
+1. [37 · Funciones y decoradores](../dias/37_funciones_y_decoradores/README.md)
 
 **Prueba de transferencia.** Traduce `compact` sin perder ceros ni listas vacías. Después escribe un generador que realice la misma operación.
 

@@ -36,11 +36,11 @@ Zero survives in both versions. Elvis falls back on null. Python or would also r
 
 ## Your first five lessons
 
-1. [02 · The disappearing zero](../days/02.md)
-1. [05 · Shared lists](../days/05.md)
-1. [11 · Mutable defaults](../days/11.md)
-1. [15 · Runtime types](../days/15.md)
-1. [21 · Data classes](../days/21.md)
+1. [02 · The disappearing zero](../days/02_variables_and_built_in_functions/README.md)
+1. [05 · Shared lists](../days/05_lists/README.md)
+1. [11 · Mutable defaults](../days/11_functions/README.md)
+1. [15 · Runtime types](../days/15_python_type_errors/README.md)
+1. [21 · Data classes](../days/21_classes_and_objects/README.md)
 
 **Transfer exercise.** Model a product with name and price. Change the price on a copy and verify the first product stays unchanged.
 

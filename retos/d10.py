@@ -1,4 +1,4 @@
-"""Día 10 · Iterar sin contadores
+"""Práctica 10 · Iterar sin contadores
 
 Construye un diccionario con claves únicas de entrada y sus valores. Lanza ValueError si difieren las longitudes.
 """

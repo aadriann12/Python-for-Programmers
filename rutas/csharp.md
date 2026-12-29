@@ -40,11 +40,11 @@ Aquí LINQ recorre el array dos veces y devuelve 12 en ambos casos. El generador
 
 ## Tus primeras cinco lecciones
 
-1. [14 · Ordenación estable](../dias/14.md)
-1. [19 · Archivos y recursos](../dias/19.md)
-1. [20 · Generadores](../dias/20.md)
-1. [21 · Clases de datos](../dias/21.md)
-1. [29 · Concurrencia asíncrona](../dias/29.md)
+1. [14 · Ordenación estable](../dias/14_funciones_de_orden_superior/README.md)
+1. [19 · Archivos y recursos](../dias/19_manejo_de_archivos/README.md)
+1. [31 · Generadores](../dias/31_generadores/README.md)
+1. [21 · Clases de datos](../dias/21_clases_y_objetos/README.md)
+1. [38 · Concurrencia asíncrona](../dias/38_concurrencia_asincrona/README.md)
 
 **Prueba de transferencia.** Repite la suma dos veces sin guardar la lista de dobles. Define una función que cree un generador nuevo en cada llamada.
 

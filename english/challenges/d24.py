@@ -1,8 +1,5 @@
-"""Day 24 · Counting events
-
-Return the most frequent event or None for empty input. Break ties by first appearance.
-"""
+"""Return mean and median as a pair for a numeric sequence. Return None for empty input."""
 
 
-def most_frequent(events):
+def summary(values):
     raise NotImplementedError

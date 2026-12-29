@@ -1,8 +1,5 @@
-"""Day 22 · Objects and protocols
-
-Build Batch(data) with a tuple snapshot. Support two passes even if data is an iterator.
-"""
+"""Extract nonempty href values from anchor tags in order, preserving duplicates."""
 
 
-class Batch:
-    pass
+def links(html):
+    raise NotImplementedError

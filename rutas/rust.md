@@ -38,11 +38,11 @@ Ambos conservan la entrada y construyen `[4, 6]`. En Rust el ejemplo toma presta
 
 ## Tus primeras cinco lecciones
 
-1. [05 · Listas compartidas](../dias/05.md)
-1. [08 · Diccionarios y ausencia](../dias/08.md)
-1. [20 · Generadores](../dias/20.md)
-1. [22 · Objetos y protocolos](../dias/22.md)
-1. [26 · JSON y patrones](../dias/26.md)
+1. [05 · Listas compartidas](../dias/05_listas/README.md)
+1. [08 · Diccionarios y ausencia](../dias/08_diccionarios/README.md)
+1. [31 · Generadores](../dias/31_generadores/README.md)
+1. [32 · Objetos y protocolos](../dias/32_objetos_y_protocolos/README.md)
+1. [35 · JSON y patrones](../dias/35_json_y_patrones/README.md)
 
 **Prueba de transferencia.** Prueba el mismo consumidor con una lista y con `iter(lista)`. Repite la operación y compara qué parte de la entrada se mantiene disponible.
 

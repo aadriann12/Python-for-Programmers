@@ -1,4 +1,4 @@
-"""Day 05 · Shared lists
+"""Practice 05 · Shared lists
 
 Build n independent empty lists. Change only the first.
 """

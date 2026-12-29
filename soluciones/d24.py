@@ -1,5 +1,6 @@
-def frecuente(eventos):
-    from collections import Counter
+def summary(values):
+    from statistics import mean, median
 
-    pares = Counter(eventos).most_common(1)
-    return pares[0][0] if pares else None
+    if not values:
+        return None
+    return mean(values), median(values)

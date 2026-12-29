@@ -1,8 +1,4 @@
-def evento(texto):
-    import json
+def page(name):
+    from html import escape
 
-    match json.loads(texto):
-        case {"tipo": "alta", "nombre": str(nombre)}:
-            return nombre
-        case _:
-            return None
+    return f"<h1>{escape(name)}</h1>"

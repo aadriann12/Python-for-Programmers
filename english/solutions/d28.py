@@ -1,11 +1,8 @@
-def safe(fn):
-    from functools import wraps
+def decode(status, body):
+    import json
 
-    @wraps(fn)
-    def call(*args, **kwargs):
-        try:
-            return fn(*args, **kwargs)
-        except ValueError:
-            return None
-
-    return call
+    if status == 204:
+        return None
+    if status != 200:
+        raise ValueError(status)
+    return json.loads(body)

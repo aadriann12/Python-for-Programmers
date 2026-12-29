@@ -1,8 +1,5 @@
-"""Día 26 · JSON y patrones
-
-Lee JSON y devuelve el nombre de un objeto con tipo "alta" y nombre de tipo str. Para cualquier otra forma válida devuelve None. Propaga errores de sintaxis.
-"""
+"""Devuelve un encabezado h1 con el nombre escapado como contenido HTML."""
 
 
-def evento(texto):
+def page(name):
     raise NotImplementedError

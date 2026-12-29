@@ -1,4 +1,4 @@
-"""Día 14 · Ordenación estable
+"""Práctica 14 · Ordenación estable
 
 Ordena pares (nombre, puntos) por puntos descendentes y nombre ascendente sin alterar la entrada.
 """

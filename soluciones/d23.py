@@ -1,4 +1,2 @@
-def proyecto(texto):
-    import tomllib
-
-    return tomllib.loads(texto)["project"]["name"]
+def in_venv(prefix, base_prefix):
+    return prefix != base_prefix

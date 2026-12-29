@@ -1,8 +1,5 @@
-"""Day 25 · CSV and money
-
-Sum the amount column of a CSV with a header. Return Decimal even for zero rows.
-"""
+"""Prepare a list of dictionaries for DataFrame.from_records. Each pair supplies zone and amount. Skip None amounts and keep zeros."""
 
 
-def invoice(text):
+def records(rows):
     raise NotImplementedError

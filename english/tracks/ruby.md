@@ -34,11 +34,11 @@ Ruby keeps zero, the empty string, the empty array and two. Python only keeps tw
 
 ## Your first five lessons
 
-1. [02 · The disappearing zero](../days/02.md)
-1. [13 · Comprehensions](../days/13.md)
-1. [15 · Runtime types](../days/15.md)
-1. [20 · Generators](../days/20.md)
-1. [28 · Functions and decorators](../days/28.md)
+1. [02 · The disappearing zero](../days/02_variables_and_built_in_functions/README.md)
+1. [13 · Comprehensions](../days/13_list_comprehensions/README.md)
+1. [15 · Runtime types](../days/15_python_type_errors/README.md)
+1. [31 · Generators](../days/31_generators/README.md)
+1. [37 · Functions and decorators](../days/37_functions_and_decorators/README.md)
 
 **Transfer exercise.** Translate compact while preserving zeros and empty lists. Then implement the same operation lazily.
 

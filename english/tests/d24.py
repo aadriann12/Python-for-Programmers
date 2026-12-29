@@ -2,18 +2,15 @@ import unittest
 
 from tests import load
 
-most_frequent = load(24, "most_frequent")
+f = load(24, "summary")
 
 
-class Day24(unittest.TestCase):
-    def test_tie(self):
-        self.assertEqual(most_frequent(["b", "a", "a", "b"]), "b")
+class Test24(unittest.TestCase):
+    def test_1(self):
+        self.assertTrue(f([1, 2, 9]) == (4, 2))
 
-    def test_empty(self):
-        self.assertIs(most_frequent([]), None)
+    def test_2(self):
+        self.assertTrue(f([1, 4]) == (2.5, 2.5))
 
-    def test_characters(self):
-        self.assertEqual(most_frequent("abb"), "b")
-
-    def test_iterator(self):
-        self.assertEqual(most_frequent(iter([2, 1, 1])), 1)
+    def test_3(self):
+        self.assertTrue(f([]) is None)
