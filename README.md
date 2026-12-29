@@ -1,4 +1,10 @@
-# Python para programadores
+# Python for Programmers
+
+**Español** · [English course](english/README.md)
+
+Learn Python in 30 days through the programming language you already know. 12 language tracks, 109 automated tests, hands-on challenges and a final project. English and Spanish.
+
+## Python para programadores
 
 **Aprende Python en 30 días a partir del lenguaje que ya conoces.** Un curso en español para quienes ya programan y quieren entender cómo se comporta Python, escribir código idiomático y detectar errores al migrar.
 

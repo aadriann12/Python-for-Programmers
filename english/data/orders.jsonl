@@ -1,0 +1,6 @@
+{"customer":" Ana ","amount":250}
+{"customer":"Leo","amount":0}
+{"customer":"Ana","amount":true}
+broken
+{"customer":"Ana","amount":100}
+{"customer":"Ana","amount":-1}
