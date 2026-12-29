@@ -57,6 +57,7 @@ def etiquetas(nombres: list[str], *, prefijo: str = "@") -> list[str]:
             resultado.append(f"{prefijo}{nombre.lower()}")
     return resultado
 
+
 print(etiquetas(["Ada", "", "Lin"], prefijo="#"))
 ```
 

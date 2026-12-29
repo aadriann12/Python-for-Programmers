@@ -41,6 +41,7 @@ def alta(x, cola=[]):
     cola.append(x)
     return len(cola)
 
+
 print(alta("A"), alta("B", []), alta("C"))
 ```
 

@@ -52,12 +52,15 @@ Escribe un generador `lecturas(lineas)` que reciba cadenas en formato `sensor=en
 
 ```python
 assert list(lecturas([" a = -3 ", "b=0", "b=n/a", "=2", "sin dato"])) == [
-    ("a", -3), ("b", 0)
+    ("a", -3),
+    ("b", 0),
 ]
+
 
 def fuente():
     yield "x=5"
     raise AssertionError("Se consumió más entrada de la necesaria")
+
 
 assert next(lecturas(fuente())) == ("x", 5)
 ```
